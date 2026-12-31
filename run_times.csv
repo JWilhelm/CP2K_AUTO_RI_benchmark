@@ -1,0 +1,696 @@
+system,version,RI_AO_RATIO,wall time (s)
+COHSEX_hBN_aug-DZVP_Gamma,before,1.5,275
+GW_Al_metal_aug-DZVP_k12,before,1.5,107
+GW_Al_metal_aug-DZVP_k12_GAMMA_CENTERED,before,1.5,112
+GW_Al_metal_aug-DZVP_k13,before,1.5,116
+GW_Al_metal_aug-DZVP_k24,before,1.5,352
+GW_GaAs_aug-DZVP_k6,before,1.5,295
+GW_MgO_all-electron_def2-TZVP_k4,before,1.5,827
+GW_MoS2_3x3_aug-SZV_Gamma,before,1.5,115
+GW_MoS2_4x4_aug-SZV_Gamma,before,1.5,159
+GW_MoS2_aug-SZV_k16,before,1.5,149
+GW_MoS2_aug-SZV_k16_GAMMA_CENTERED,before,1.5,183
+GW_MoS2_aug-SZV_k9,before,1.5,63
+GW_NiO_UKS_DZVP_k4,before,1.5,247
+GW_Si_aug-DZVP_k12,before,1.5,402
+GW_Si_aug-DZVP_k7,before,1.5,157
+GW_Si_aug-DZVP_k8_GAMMA_CENTERED,before,1.5,182
+GW_Si_aug-TZVP_k8,before,1.5,1538
+GW_WSe2_aug-TZVP_k12,before,1.5,671
+GW_ZnO_all-electron_def2-TZVP_k4,before,1.5,725
+GW_ZrO2_aug-SZV_k2,before,1.5,1967
+GW_pentacene_all-electron_aug-cc-pVTZ,before,1.5,792
+GW_polyacetylene_8x_aug-DZVP_Gamma,before,1.5,88
+HSE06_ADMM_MD_NaCl_DZVP_k4,before,1.5,228
+HSE06_ADMM_MnO2_UKS_DZVP_k10_by_Growl_10,before,1.5,88
+HSE06_ADMM_NaLi0.33Mn0.67O2_UKS_TZVP_k4_by_Growl_12,before,1.5,835
+HSE06_ADMM_NaMnO2_UKS_DZVP_k10_by_Growl_11,before,1.5,225
+HSE06_ADMM_NiO_UKS_DZVP_k8_by_Growl_9,before,1.5,291
+HSE06_ADMM_TiO2_TZVP_k8_by_Growl_7,before,1.5,176
+HSE06_ADMM_ZnO_DZVP_k12_GAMMA_CENTERED,before,1.5,143
+HSE06_ADMM_ZnO_DZVP_k12_by_Growl_8,before,1.5,143
+HSE06_ADMM_ZnO_DZVP_k9,before,1.5,114
+HSE06_ADMM_bands_GaAs_TZVP_k8,before,1.5,41
+HSE06_ADMM_bands_MoS2_layer_TZVP_k12,before,1.5,27
+HSE06_ADMM_forces_MoS2_layer_TZVP_k18,before,1.5,49
+HSE06_Al_metal_aug-TZVP_k12,before,1.5,2593
+HSE06_Fe_UKS_TZVP_k8,before,1.5,2783
+HSE06_Kr_aug-TZVP_k6,before,1.5,1534
+HSE06_MoS2_aug-DZVP_k9_numeric,before,1.5,337
+HSE06_NaCl_aug-DZVP_k8,before,1.5,719
+HSE06_NaCl_aug-DZVP_k8_2_threads,before,1.5,715
+HSE06_NaCl_sheared_DZVP_k4,before,1.5,37
+HSE06_Si216_aug-DZVP_Gamma,before,1.5,152
+HSE06_Si8_aug-DZVP_k3,before,1.5,1213
+HSE06_Si_aug-DZVP_k16,before,1.5,315
+HSE06_Si_aug-DZVP_k4_cell_opt,before,1.5,1742
+HSE06_Si_aug-DZVP_k4_numeric,before,1.5,1199
+HSE06_Si_aug-DZVP_k8,before,1.5,1144
+HSE06_Si_sheared_aug-DZVP_k5,before,1.5,633
+HSE06_bands_Si_aug-DZVP_k6,before,1.5,204
+HSE06_forces_MoS2_layer_aug-DZVP_k6,before,1.5,841
+HSE06_forces_Si_aug-DZVP_k5_auto,before,1.5,1198
+HSE06_forces_hBN_layer_aug-DZVP_k12,before,1.5,178
+PBE0_ADMM_C_DZVP_k16_by_Growl_1,before,1.5,112
+PBE0_ADMM_CaSO4_DZVP_k5_by_Growl_6,before,1.5,101
+PBE0_ADMM_Li_metal_TZVP_k16_by_Growl_3,before,1.5,84
+PBE0_ADMM_MgO_aug-TZVP_k11,before,1.5,110
+PBE0_ADMM_MgO_aug-TZVP_k12,before,1.5,125
+PBE0_ADMM_MgO_aug-TZVP_k12_GAMMA_CENTERED,before,1.5,121
+PBE0_ADMM_NaCl_TZVP_k8_by_Growl_4,before,1.5,87
+PBE0_ADMM_Si_DZVP_k16_by_Growl_2,before,1.5,55
+PBE0_ADMM_Si_TZVP_k20,before,1.5,120
+PBE0_ADMM_forces_hBN_layer_TZVP_k30,before,1.5,21
+PBE0_Al_metal_aug-DZVP_k12_full_SCF,before,1.5,242
+PBE0_H2O64_TZV2P_Gamma,before,1.5,1087
+PBE0_Si_aug-DZVP_k8_energy,before,1.5,146
+RPA_Al_metal_ccGRB-Q_k8,before,1.5,761
+RPA_H2O16_cluster_all-electron_def2-TZVP,before,1.5,237
+RPA_H2O64_DZVP_Gamma,before,1.5,466
+RPA_Si_ccGRB-Q_k7,before,1.5,443
+RPA_Si_ccGRB-Q_k8,before,1.5,477
+RPA_Si_ccGRB-Q_k8_GAMMA_CENTERED,before,1.5,482
+RPA_forces_Al_metal_ccGRB-T_k10,before,1.5,935
+RPA_forces_LiH_all-electron_def2-TZVP_k4,before,1.5,995
+RPA_forces_Li_UKS_metal_QZ-RPA_k8,before,1.5,2624
+RPA_forces_Mg_metal_QZ-RPA_k4,before,1.5,2216
+RPA_forces_Si_ccGRB-D_k4_numeric,before,1.5,230
+RPA_forces_Si_ccGRB-T_k5,before,1.5,1009
+RPA_forces_Si_ccGRB-T_k6,before,1.5,1036
+RPA_forces_Si_ccGRB-T_k6_GAMMA_CENTERED,before,1.5,1041
+RPA_forces_hBN_ccGRB-Q_k12,before,1.5,485
+RPA_forces_hBN_ccGRB-Q_k12_GAMMA_CENTERED,before,1.5,483
+RPA_forces_hBN_ccGRB-Q_k9,before,1.5,423
+RPA_forces_polyacetylene_ccGRB-Q_k16,before,1.5,107
+RTBSE_benzene_TDA_aug-DZVP,before,1.5,123
+RTBSE_benzene_aug-DZVP,before,1.5,149
+evGW0_Si_aug-DZVP_k9,before,1.5,246
+wB97X-D_ADMM_CO2_DZVP_k6_by_Growl_5,before,1.5,41
+COHSEX_hBN_aug-DZVP_Gamma,This pull request,1.5,265
+GW_Al_metal_aug-DZVP_k12,This pull request,1.5,153
+GW_Al_metal_aug-DZVP_k12_GAMMA_CENTERED,This pull request,1.5,150
+GW_Al_metal_aug-DZVP_k13,This pull request,1.5,163
+GW_Al_metal_aug-DZVP_k24,This pull request,1.5,393
+GW_GaAs_aug-DZVP_k6,This pull request,1.5,316
+GW_MgO_all-electron_def2-TZVP_k4,This pull request,1.5,958
+GW_MoS2_3x3_aug-SZV_Gamma,This pull request,1.5,82
+GW_MoS2_4x4_aug-SZV_Gamma,This pull request,1.5,138
+GW_MoS2_aug-SZV_k16,This pull request,1.5,164
+GW_MoS2_aug-SZV_k16_GAMMA_CENTERED,This pull request,1.5,169
+GW_MoS2_aug-SZV_k9,This pull request,1.5,80
+GW_NiO_UKS_DZVP_k4,This pull request,1.5,191
+GW_Si_aug-DZVP_k12,This pull request,1.5,403
+GW_Si_aug-DZVP_k7,This pull request,1.5,174
+GW_Si_aug-DZVP_k8_GAMMA_CENTERED,This pull request,1.5,201
+GW_Si_aug-TZVP_k8,This pull request,1.5,1800
+GW_WSe2_aug-TZVP_k12,This pull request,1.5,799
+GW_ZnO_all-electron_def2-TZVP_k4,This pull request,1.5,811
+GW_ZrO2_aug-SZV_k2,This pull request,1.5,1887
+GW_pentacene_all-electron_aug-cc-pVTZ,This pull request,1.5,1038
+GW_polyacetylene_8x_aug-DZVP_Gamma,This pull request,1.5,121
+HSE06_ADMM_MD_NaCl_DZVP_k4,This pull request,1.5,199
+HSE06_ADMM_MnO2_UKS_DZVP_k10_by_Growl_10,This pull request,1.5,92
+HSE06_ADMM_NaLi0.33Mn0.67O2_UKS_TZVP_k4_by_Growl_12,This pull request,1.5,774
+HSE06_ADMM_NaMnO2_UKS_DZVP_k10_by_Growl_11,This pull request,1.5,197
+HSE06_ADMM_NiO_UKS_DZVP_k8_by_Growl_9,This pull request,1.5,218
+HSE06_ADMM_TiO2_TZVP_k8_by_Growl_7,This pull request,1.5,181
+HSE06_ADMM_ZnO_DZVP_k12_GAMMA_CENTERED,This pull request,1.5,144
+HSE06_ADMM_ZnO_DZVP_k12_by_Growl_8,This pull request,1.5,137
+HSE06_ADMM_ZnO_DZVP_k9,This pull request,1.5,126
+HSE06_ADMM_bands_GaAs_TZVP_k8,This pull request,1.5,59
+HSE06_ADMM_bands_MoS2_layer_TZVP_k12,This pull request,1.5,38
+HSE06_ADMM_forces_MoS2_layer_TZVP_k18,This pull request,1.5,55
+HSE06_Al_metal_aug-TZVP_k12,This pull request,1.5,3574
+HSE06_Fe_UKS_TZVP_k8,This pull request,1.5,1737
+HSE06_Kr_aug-TZVP_k6,This pull request,1.5,1852
+HSE06_MoS2_aug-DZVP_k9_numeric,This pull request,1.5,366
+HSE06_NaCl_aug-DZVP_k8,This pull request,1.5,908
+HSE06_NaCl_aug-DZVP_k8_2_threads,This pull request,1.5,917
+HSE06_NaCl_sheared_DZVP_k4,This pull request,1.5,35
+HSE06_Si216_aug-DZVP_Gamma,This pull request,1.5,187
+HSE06_Si8_aug-DZVP_k3,This pull request,1.5,1343
+HSE06_Si_aug-DZVP_k16,This pull request,1.5,417
+HSE06_Si_aug-DZVP_k4_cell_opt,This pull request,1.5,2629
+HSE06_Si_aug-DZVP_k4_numeric,This pull request,1.5,1238
+HSE06_Si_aug-DZVP_k8,This pull request,1.5,1403
+HSE06_Si_sheared_aug-DZVP_k5,This pull request,1.5,959
+HSE06_bands_Si_aug-DZVP_k6,This pull request,1.5,415
+HSE06_forces_MoS2_layer_aug-DZVP_k6,This pull request,1.5,947
+HSE06_forces_Si_aug-DZVP_k5_auto,This pull request,1.5,1227
+HSE06_forces_hBN_layer_aug-DZVP_k12,This pull request,1.5,290
+PBE0_ADMM_C_DZVP_k16_by_Growl_1,This pull request,1.5,113
+PBE0_ADMM_CaSO4_DZVP_k5_by_Growl_6,This pull request,1.5,99
+PBE0_ADMM_Li_metal_TZVP_k16_by_Growl_3,This pull request,1.5,97
+PBE0_ADMM_MgO_aug-TZVP_k11,This pull request,1.5,112
+PBE0_ADMM_MgO_aug-TZVP_k12,This pull request,1.5,130
+PBE0_ADMM_MgO_aug-TZVP_k12_GAMMA_CENTERED,This pull request,1.5,123
+PBE0_ADMM_NaCl_TZVP_k8_by_Growl_4,This pull request,1.5,93
+PBE0_ADMM_Si_DZVP_k16_by_Growl_2,This pull request,1.5,56
+PBE0_ADMM_Si_TZVP_k20,This pull request,1.5,127
+PBE0_ADMM_forces_hBN_layer_TZVP_k30,This pull request,1.5,35
+PBE0_Al_metal_aug-DZVP_k12_full_SCF,This pull request,1.5,340
+PBE0_H2O64_TZV2P_Gamma,This pull request,1.5,1554
+PBE0_Si_aug-DZVP_k8_energy,This pull request,1.5,282
+RPA_Al_metal_ccGRB-Q_k8,This pull request,1.5,1063
+RPA_H2O16_cluster_all-electron_def2-TZVP,This pull request,1.5,228
+RPA_H2O64_DZVP_Gamma,This pull request,1.5,241
+RPA_Si_ccGRB-Q_k7,This pull request,1.5,507
+RPA_Si_ccGRB-Q_k8,This pull request,1.5,545
+RPA_Si_ccGRB-Q_k8_GAMMA_CENTERED,This pull request,1.5,558
+RPA_forces_Al_metal_ccGRB-T_k10,This pull request,1.5,1123
+RPA_forces_LiH_all-electron_def2-TZVP_k4,This pull request,1.5,1206
+RPA_forces_Mg_metal_QZ-RPA_k4,This pull request,1.5,2686
+RPA_forces_Si_ccGRB-D_k4_numeric,This pull request,1.5,289
+RPA_forces_Si_ccGRB-T_k5,This pull request,1.5,1175
+RPA_forces_Si_ccGRB-T_k6,This pull request,1.5,1192
+RPA_forces_Si_ccGRB-T_k6_GAMMA_CENTERED,This pull request,1.5,1171
+RPA_forces_hBN_ccGRB-Q_k12,This pull request,1.5,532
+RPA_forces_hBN_ccGRB-Q_k12_GAMMA_CENTERED,This pull request,1.5,521
+RPA_forces_hBN_ccGRB-Q_k9,This pull request,1.5,462
+RPA_forces_polyacetylene_ccGRB-Q_k16,This pull request,1.5,129
+RTBSE_benzene_TDA_aug-DZVP,This pull request,1.5,131
+RTBSE_benzene_aug-DZVP,This pull request,1.5,173
+evGW0_Si_aug-DZVP_k9,This pull request,1.5,227
+wB97X-D_ADMM_CO2_DZVP_k6_by_Growl_5,This pull request,1.5,45
+COHSEX_hBN_aug-DZVP_Gamma,before,2,292
+GW_Al_metal_aug-DZVP_k12,before,2,138
+GW_Al_metal_aug-DZVP_k12_GAMMA_CENTERED,before,2,110
+GW_Al_metal_aug-DZVP_k13,before,2,132
+GW_Al_metal_aug-DZVP_k24,before,2,369
+GW_GaAs_aug-DZVP_k6,before,2,361
+GW_MgO_all-electron_def2-TZVP_k4,before,2,908
+GW_MoS2_3x3_aug-SZV_Gamma,before,2,111
+GW_MoS2_4x4_aug-SZV_Gamma,before,2,165
+GW_MoS2_aug-SZV_k16,before,2,158
+GW_MoS2_aug-SZV_k16_GAMMA_CENTERED,before,2,189
+GW_MoS2_aug-SZV_k9,before,2,73
+GW_NiO_UKS_DZVP_k4,before,2,271
+GW_Si_aug-DZVP_k12,before,2,396
+GW_Si_aug-DZVP_k7,before,2,172
+GW_Si_aug-DZVP_k8_GAMMA_CENTERED,before,2,210
+GW_Si_aug-TZVP_k8,before,2,1777
+GW_WSe2_aug-TZVP_k12,before,2,750
+GW_ZnO_all-electron_def2-TZVP_k4,before,2,853
+GW_ZrO2_aug-SZV_k2,before,2,2272
+GW_pentacene_all-electron_aug-cc-pVTZ,before,2,807
+GW_polyacetylene_8x_aug-DZVP_Gamma,before,2,91
+HSE06_ADMM_MD_NaCl_DZVP_k4,before,2,246
+HSE06_ADMM_MnO2_UKS_DZVP_k10_by_Growl_10,before,2,88
+HSE06_ADMM_NaLi0.33Mn0.67O2_UKS_TZVP_k4_by_Growl_12,before,2,888
+HSE06_ADMM_NaMnO2_UKS_DZVP_k10_by_Growl_11,before,2,245
+HSE06_ADMM_NiO_UKS_DZVP_k8_by_Growl_9,before,2,309
+HSE06_ADMM_TiO2_TZVP_k8_by_Growl_7,before,2,189
+HSE06_ADMM_ZnO_DZVP_k12_GAMMA_CENTERED,before,2,147
+HSE06_ADMM_ZnO_DZVP_k12_by_Growl_8,before,2,148
+HSE06_ADMM_ZnO_DZVP_k9,before,2,125
+HSE06_ADMM_bands_GaAs_TZVP_k8,before,2,47
+HSE06_ADMM_bands_MoS2_layer_TZVP_k12,before,2,30
+HSE06_ADMM_forces_MoS2_layer_TZVP_k18,before,2,50
+HSE06_Al_metal_aug-TZVP_k12,before,2,2726
+HSE06_Fe_UKS_TZVP_k8,before,2,3132
+HSE06_Kr_aug-TZVP_k6,before,2,1739
+HSE06_MoS2_aug-DZVP_k9_numeric,before,2,355
+HSE06_NaCl_aug-DZVP_k8,before,2,782
+HSE06_NaCl_aug-DZVP_k8_2_threads,before,2,764
+HSE06_NaCl_sheared_DZVP_k4,before,2,41
+HSE06_Si216_aug-DZVP_Gamma,before,2,187
+HSE06_Si8_aug-DZVP_k3,before,2,1354
+HSE06_Si_aug-DZVP_k16,before,2,375
+HSE06_Si_aug-DZVP_k4_cell_opt,before,2,1926
+HSE06_Si_aug-DZVP_k4_numeric,before,2,1207
+HSE06_Si_aug-DZVP_k8,before,2,1263
+HSE06_Si_sheared_aug-DZVP_k5,before,2,677
+HSE06_bands_Si_aug-DZVP_k6,before,2,223
+HSE06_forces_MoS2_layer_aug-DZVP_k6,before,2,886
+HSE06_forces_Si_aug-DZVP_k5_auto,before,2,1265
+HSE06_forces_hBN_layer_aug-DZVP_k12,before,2,192
+PBE0_ADMM_C_DZVP_k16_by_Growl_1,before,2,118
+PBE0_ADMM_CaSO4_DZVP_k5_by_Growl_6,before,2,105
+PBE0_ADMM_Li_metal_TZVP_k16_by_Growl_3,before,2,89
+PBE0_ADMM_MgO_aug-TZVP_k11,before,2,121
+PBE0_ADMM_MgO_aug-TZVP_k12,before,2,127
+PBE0_ADMM_MgO_aug-TZVP_k12_GAMMA_CENTERED,before,2,123
+PBE0_ADMM_NaCl_TZVP_k8_by_Growl_4,before,2,94
+PBE0_ADMM_Si_DZVP_k16_by_Growl_2,before,2,55
+PBE0_ADMM_Si_TZVP_k20,before,2,125
+PBE0_ADMM_forces_hBN_layer_TZVP_k30,before,2,22
+PBE0_Al_metal_aug-DZVP_k12_full_SCF,before,2,251
+PBE0_H2O64_TZV2P_Gamma,before,2,1131
+PBE0_Si_aug-DZVP_k8_energy,before,2,146
+RPA_Al_metal_ccGRB-Q_k8,before,2,802
+RPA_H2O16_cluster_all-electron_def2-TZVP,before,2,241
+RPA_H2O64_DZVP_Gamma,before,2,475
+RPA_Si_ccGRB-Q_k7,before,2,505
+RPA_Si_ccGRB-Q_k8,before,2,536
+RPA_Si_ccGRB-Q_k8_GAMMA_CENTERED,before,2,559
+RPA_forces_Al_metal_ccGRB-T_k10,before,2,1000
+RPA_forces_LiH_all-electron_def2-TZVP_k4,before,2,938
+RPA_forces_Li_UKS_metal_QZ-RPA_k8,before,2,2862
+RPA_forces_Mg_metal_QZ-RPA_k4,before,2,2694
+RPA_forces_Si_ccGRB-D_k4_numeric,before,2,241
+RPA_forces_Si_ccGRB-T_k5,before,2,1078
+RPA_forces_Si_ccGRB-T_k6,before,2,1118
+RPA_forces_Si_ccGRB-T_k6_GAMMA_CENTERED,before,2,1117
+RPA_forces_hBN_ccGRB-Q_k12,before,2,571
+RPA_forces_hBN_ccGRB-Q_k12_GAMMA_CENTERED,before,2,563
+RPA_forces_hBN_ccGRB-Q_k9,before,2,501
+RPA_forces_polyacetylene_ccGRB-Q_k16,before,2,121
+RTBSE_benzene_TDA_aug-DZVP,before,2,114
+RTBSE_benzene_aug-DZVP,before,2,159
+evGW0_Si_aug-DZVP_k9,before,2,250
+wB97X-D_ADMM_CO2_DZVP_k6_by_Growl_5,before,2,47
+COHSEX_hBN_aug-DZVP_Gamma,This pull request,2,292
+GW_Al_metal_aug-DZVP_k12,This pull request,2,178
+GW_Al_metal_aug-DZVP_k12_GAMMA_CENTERED,This pull request,2,162
+GW_Al_metal_aug-DZVP_k13,This pull request,2,172
+GW_Al_metal_aug-DZVP_k24,This pull request,2,408
+GW_GaAs_aug-DZVP_k6,This pull request,2,388
+GW_MgO_all-electron_def2-TZVP_k4,This pull request,2,1279
+GW_MoS2_3x3_aug-SZV_Gamma,This pull request,2,90
+GW_MoS2_4x4_aug-SZV_Gamma,This pull request,2,148
+GW_MoS2_aug-SZV_k16,This pull request,2,165
+GW_MoS2_aug-SZV_k16_GAMMA_CENTERED,This pull request,2,207
+GW_MoS2_aug-SZV_k9,This pull request,2,89
+GW_NiO_UKS_DZVP_k4,This pull request,2,227
+GW_Si_aug-DZVP_k12,This pull request,2,433
+GW_Si_aug-DZVP_k7,This pull request,2,206
+GW_Si_aug-DZVP_k8_GAMMA_CENTERED,This pull request,2,228
+GW_Si_aug-TZVP_k8,This pull request,2,2109
+GW_WSe2_aug-TZVP_k12,This pull request,2,946
+GW_ZnO_all-electron_def2-TZVP_k4,This pull request,2,914
+GW_ZrO2_aug-SZV_k2,This pull request,2,2190
+GW_pentacene_all-electron_aug-cc-pVTZ,This pull request,2,1065
+GW_polyacetylene_8x_aug-DZVP_Gamma,This pull request,2,124
+HSE06_ADMM_MD_NaCl_DZVP_k4,This pull request,2,217
+HSE06_ADMM_MnO2_UKS_DZVP_k10_by_Growl_10,This pull request,2,97
+HSE06_ADMM_NaLi0.33Mn0.67O2_UKS_TZVP_k4_by_Growl_12,This pull request,2,892
+HSE06_ADMM_NaMnO2_UKS_DZVP_k10_by_Growl_11,This pull request,2,220
+HSE06_ADMM_NiO_UKS_DZVP_k8_by_Growl_9,This pull request,2,256
+HSE06_ADMM_TiO2_TZVP_k8_by_Growl_7,This pull request,2,188
+HSE06_ADMM_ZnO_DZVP_k12_GAMMA_CENTERED,This pull request,2,153
+HSE06_ADMM_ZnO_DZVP_k12_by_Growl_8,This pull request,2,158
+HSE06_ADMM_ZnO_DZVP_k9,This pull request,2,133
+HSE06_ADMM_bands_GaAs_TZVP_k8,This pull request,2,59
+HSE06_ADMM_bands_MoS2_layer_TZVP_k12,This pull request,2,40
+HSE06_ADMM_forces_MoS2_layer_TZVP_k18,This pull request,2,62
+HSE06_Al_metal_aug-TZVP_k12,This pull request,2,3922
+HSE06_Fe_UKS_TZVP_k8,This pull request,2,2115
+HSE06_Kr_aug-TZVP_k6,This pull request,2,2140
+HSE06_MoS2_aug-DZVP_k9_numeric,This pull request,2,403
+HSE06_NaCl_aug-DZVP_k8,This pull request,2,1260
+HSE06_NaCl_aug-DZVP_k8_2_threads,This pull request,2,1243
+HSE06_NaCl_sheared_DZVP_k4,This pull request,2,43
+HSE06_Si216_aug-DZVP_Gamma,This pull request,2,228
+HSE06_Si8_aug-DZVP_k3,This pull request,2,1558
+HSE06_Si_aug-DZVP_k16,This pull request,2,527
+HSE06_Si_aug-DZVP_k4_cell_opt,This pull request,2,3541
+HSE06_Si_aug-DZVP_k4_numeric,This pull request,2,1726
+HSE06_Si_aug-DZVP_k8,This pull request,2,1938
+HSE06_Si_sheared_aug-DZVP_k5,This pull request,2,1324
+HSE06_bands_Si_aug-DZVP_k6,This pull request,2,487
+HSE06_forces_MoS2_layer_aug-DZVP_k6,This pull request,2,1315
+HSE06_forces_Si_aug-DZVP_k5_auto,This pull request,2,1684
+HSE06_forces_hBN_layer_aug-DZVP_k12,This pull request,2,374
+PBE0_ADMM_C_DZVP_k16_by_Growl_1,This pull request,2,135
+PBE0_ADMM_CaSO4_DZVP_k5_by_Growl_6,This pull request,2,112
+PBE0_ADMM_Li_metal_TZVP_k16_by_Growl_3,This pull request,2,98
+PBE0_ADMM_MgO_aug-TZVP_k11,This pull request,2,125
+PBE0_ADMM_MgO_aug-TZVP_k12,This pull request,2,133
+PBE0_ADMM_MgO_aug-TZVP_k12_GAMMA_CENTERED,This pull request,2,120
+PBE0_ADMM_NaCl_TZVP_k8_by_Growl_4,This pull request,2,96
+PBE0_ADMM_Si_DZVP_k16_by_Growl_2,This pull request,2,55
+PBE0_ADMM_Si_TZVP_k20,This pull request,2,138
+PBE0_ADMM_forces_hBN_layer_TZVP_k30,This pull request,2,38
+PBE0_Al_metal_aug-DZVP_k12_full_SCF,This pull request,2,376
+PBE0_H2O64_TZV2P_Gamma,This pull request,2,1742
+PBE0_Si_aug-DZVP_k8_energy,This pull request,2,311
+RPA_Al_metal_ccGRB-Q_k8,This pull request,2,1180
+RPA_H2O16_cluster_all-electron_def2-TZVP,This pull request,2,242
+RPA_H2O64_DZVP_Gamma,This pull request,2,264
+RPA_Si_ccGRB-Q_k7,This pull request,2,606
+RPA_Si_ccGRB-Q_k8,This pull request,2,651
+RPA_Si_ccGRB-Q_k8_GAMMA_CENTERED,This pull request,2,665
+RPA_forces_Al_metal_ccGRB-T_k10,This pull request,2,1267
+RPA_forces_LiH_all-electron_def2-TZVP_k4,This pull request,2,1247
+RPA_forces_Li_UKS_metal_QZ-RPA_k8,This pull request,2,4333
+RPA_forces_Mg_metal_QZ-RPA_k4,This pull request,2,3047
+RPA_forces_Si_ccGRB-D_k4_numeric,This pull request,2,302
+RPA_forces_Si_ccGRB-T_k5,This pull request,2,1406
+RPA_forces_Si_ccGRB-T_k6,This pull request,2,1436
+RPA_forces_Si_ccGRB-T_k6_GAMMA_CENTERED,This pull request,2,1449
+RPA_forces_hBN_ccGRB-Q_k12,This pull request,2,647
+RPA_forces_hBN_ccGRB-Q_k12_GAMMA_CENTERED,This pull request,2,642
+RPA_forces_hBN_ccGRB-Q_k9,This pull request,2,565
+RPA_forces_polyacetylene_ccGRB-Q_k16,This pull request,2,138
+RTBSE_benzene_TDA_aug-DZVP,This pull request,2,124
+RTBSE_benzene_aug-DZVP,This pull request,2,174
+evGW0_Si_aug-DZVP_k9,This pull request,2,276
+wB97X-D_ADMM_CO2_DZVP_k6_by_Growl_5,This pull request,2,49
+COHSEX_hBN_aug-DZVP_Gamma,before,2.5,317
+GW_Al_metal_aug-DZVP_k12,before,2.5,146
+GW_Al_metal_aug-DZVP_k12_GAMMA_CENTERED,before,2.5,137
+GW_Al_metal_aug-DZVP_k13,before,2.5,155
+GW_Al_metal_aug-DZVP_k24,before,2.5,417
+GW_GaAs_aug-DZVP_k6,before,2.5,415
+GW_MgO_all-electron_def2-TZVP_k4,before,2.5,1279
+GW_MoS2_3x3_aug-SZV_Gamma,before,2.5,115
+GW_MoS2_4x4_aug-SZV_Gamma,before,2.5,172
+GW_MoS2_aug-SZV_k16,before,2.5,180
+GW_MoS2_aug-SZV_k16_GAMMA_CENTERED,before,2.5,195
+GW_MoS2_aug-SZV_k9,before,2.5,79
+GW_NiO_UKS_DZVP_k4,before,2.5,289
+GW_Si_aug-DZVP_k12,before,2.5,468
+GW_Si_aug-DZVP_k7,before,2.5,184
+GW_Si_aug-DZVP_k8_GAMMA_CENTERED,before,2.5,210
+GW_Si_aug-TZVP_k8,before,2.5,1997
+GW_WSe2_aug-TZVP_k12,before,2.5,820
+GW_ZnO_all-electron_def2-TZVP_k4,before,2.5,895
+GW_ZrO2_aug-SZV_k2,before,2.5,2491
+GW_pentacene_all-electron_aug-cc-pVTZ,before,2.5,793
+GW_polyacetylene_8x_aug-DZVP_Gamma,before,2.5,97
+HSE06_ADMM_MD_NaCl_DZVP_k4,before,2.5,246
+HSE06_ADMM_MnO2_UKS_DZVP_k10_by_Growl_10,before,2.5,99
+HSE06_ADMM_NaLi0.33Mn0.67O2_UKS_TZVP_k4_by_Growl_12,before,2.5,947
+HSE06_ADMM_NaMnO2_UKS_DZVP_k10_by_Growl_11,before,2.5,250
+HSE06_ADMM_NiO_UKS_DZVP_k8_by_Growl_9,before,2.5,304
+HSE06_ADMM_TiO2_TZVP_k8_by_Growl_7,before,2.5,204
+HSE06_ADMM_ZnO_DZVP_k12_GAMMA_CENTERED,before,2.5,148
+HSE06_ADMM_ZnO_DZVP_k12_by_Growl_8,before,2.5,164
+HSE06_ADMM_ZnO_DZVP_k9,before,2.5,152
+HSE06_ADMM_bands_GaAs_TZVP_k8,before,2.5,46
+HSE06_ADMM_bands_MoS2_layer_TZVP_k12,before,2.5,29
+HSE06_ADMM_forces_MoS2_layer_TZVP_k18,before,2.5,53
+HSE06_Al_metal_aug-TZVP_k12,before,2.5,3040
+HSE06_Fe_UKS_TZVP_k8,before,2.5,3141
+HSE06_Kr_aug-TZVP_k6,before,2.5,1964
+HSE06_MoS2_aug-DZVP_k9_numeric,before,2.5,370
+HSE06_NaCl_aug-DZVP_k8,before,2.5,885
+HSE06_NaCl_aug-DZVP_k8_2_threads,before,2.5,821
+HSE06_NaCl_sheared_DZVP_k4,before,2.5,41
+HSE06_Si216_aug-DZVP_Gamma,before,2.5,209
+HSE06_Si8_aug-DZVP_k3,before,2.5,1478
+HSE06_Si_aug-DZVP_k16,before,2.5,415
+HSE06_Si_aug-DZVP_k4_cell_opt,before,2.5,2217
+HSE06_Si_aug-DZVP_k4_numeric,before,2.5,1358
+HSE06_Si_aug-DZVP_k8,before,2.5,1496
+HSE06_Si_sheared_aug-DZVP_k5,before,2.5,776
+HSE06_bands_Si_aug-DZVP_k6,before,2.5,240
+HSE06_forces_MoS2_layer_aug-DZVP_k6,before,2.5,948
+HSE06_forces_Si_aug-DZVP_k5_auto,before,2.5,360
+HSE06_forces_hBN_layer_aug-DZVP_k12,before,2.5,204
+PBE0_ADMM_C_DZVP_k16_by_Growl_1,before,2.5,119
+PBE0_ADMM_CaSO4_DZVP_k5_by_Growl_6,before,2.5,110
+PBE0_ADMM_Li_metal_TZVP_k16_by_Growl_3,before,2.5,110
+PBE0_ADMM_MgO_aug-TZVP_k11,before,2.5,115
+PBE0_ADMM_MgO_aug-TZVP_k12,before,2.5,125
+PBE0_ADMM_MgO_aug-TZVP_k12_GAMMA_CENTERED,before,2.5,132
+PBE0_ADMM_NaCl_TZVP_k8_by_Growl_4,before,2.5,105
+PBE0_ADMM_Si_DZVP_k16_by_Growl_2,before,2.5,52
+PBE0_ADMM_Si_TZVP_k20,before,2.5,134
+PBE0_ADMM_forces_hBN_layer_TZVP_k30,before,2.5,23
+PBE0_Al_metal_aug-DZVP_k12_full_SCF,before,2.5,281
+PBE0_H2O64_TZV2P_Gamma,before,2.5,1197
+PBE0_Si_aug-DZVP_k8_energy,before,2.5,146
+RPA_Al_metal_ccGRB-Q_k8,before,2.5,942
+RPA_H2O16_cluster_all-electron_def2-TZVP,before,2.5,240
+RPA_H2O64_DZVP_Gamma,before,2.5,485
+RPA_Si_ccGRB-Q_k7,before,2.5,580
+RPA_Si_ccGRB-Q_k8,before,2.5,651
+RPA_Si_ccGRB-Q_k8_GAMMA_CENTERED,before,2.5,642
+RPA_forces_Al_metal_ccGRB-T_k10,before,2.5,1006
+RPA_forces_LiH_all-electron_def2-TZVP_k4,before,2.5,1176
+RPA_forces_Li_UKS_metal_QZ-RPA_k8,before,2.5,3159
+RPA_forces_Mg_metal_QZ-RPA_k4,before,2.5,3288
+RPA_forces_Si_ccGRB-D_k4_numeric,before,2.5,252
+RPA_forces_Si_ccGRB-T_k5,before,2.5,1112
+RPA_forces_Si_ccGRB-T_k6,before,2.5,1137
+RPA_forces_Si_ccGRB-T_k6_GAMMA_CENTERED,before,2.5,1149
+RPA_forces_hBN_ccGRB-Q_k12,before,2.5,773
+RPA_forces_hBN_ccGRB-Q_k12_GAMMA_CENTERED,before,2.5,717
+RPA_forces_hBN_ccGRB-Q_k9,before,2.5,587
+RPA_forces_polyacetylene_ccGRB-Q_k16,before,2.5,122
+RTBSE_benzene_TDA_aug-DZVP,before,2.5,115
+RTBSE_benzene_aug-DZVP,before,2.5,155
+evGW0_Si_aug-DZVP_k9,before,2.5,265
+wB97X-D_ADMM_CO2_DZVP_k6_by_Growl_5,before,2.5,51
+COHSEX_hBN_aug-DZVP_Gamma,This pull request,2.5,327
+GW_Al_metal_aug-DZVP_k12,This pull request,2.5,175
+GW_Al_metal_aug-DZVP_k12_GAMMA_CENTERED,This pull request,2.5,169
+GW_Al_metal_aug-DZVP_k13,This pull request,2.5,192
+GW_Al_metal_aug-DZVP_k24,This pull request,2.5,443
+GW_GaAs_aug-DZVP_k6,This pull request,2.5,496
+GW_MgO_all-electron_def2-TZVP_k4,This pull request,2.5,1235
+GW_MoS2_3x3_aug-SZV_Gamma,This pull request,2.5,109
+GW_MoS2_4x4_aug-SZV_Gamma,This pull request,2.5,176
+GW_MoS2_aug-SZV_k16,This pull request,2.5,190
+GW_MoS2_aug-SZV_k16_GAMMA_CENTERED,This pull request,2.5,185
+GW_MoS2_aug-SZV_k9,This pull request,2.5,92
+GW_NiO_UKS_DZVP_k4,This pull request,2.5,282
+GW_Si_aug-DZVP_k12,This pull request,2.5,475
+GW_Si_aug-DZVP_k7,This pull request,2.5,217
+GW_Si_aug-DZVP_k8_GAMMA_CENTERED,This pull request,2.5,260
+GW_Si_aug-TZVP_k8,This pull request,2.5,2544
+GW_WSe2_aug-TZVP_k12,This pull request,2.5,1031
+GW_ZnO_all-electron_def2-TZVP_k4,This pull request,2.5,1076
+GW_ZrO2_aug-SZV_k2,This pull request,2.5,2819
+GW_pentacene_all-electron_aug-cc-pVTZ,This pull request,2.5,1102
+GW_polyacetylene_8x_aug-DZVP_Gamma,This pull request,2.5,158
+HSE06_ADMM_MD_NaCl_DZVP_k4,This pull request,2.5,263
+HSE06_ADMM_MnO2_UKS_DZVP_k10_by_Growl_10,This pull request,2.5,104
+HSE06_ADMM_NaLi0.33Mn0.67O2_UKS_TZVP_k4_by_Growl_12,This pull request,2.5,1000
+HSE06_ADMM_NaMnO2_UKS_DZVP_k10_by_Growl_11,This pull request,2.5,253
+HSE06_ADMM_NiO_UKS_DZVP_k8_by_Growl_9,This pull request,2.5,276
+HSE06_ADMM_TiO2_TZVP_k8_by_Growl_7,This pull request,2.5,212
+HSE06_ADMM_ZnO_DZVP_k12_GAMMA_CENTERED,This pull request,2.5,180
+HSE06_ADMM_ZnO_DZVP_k12_by_Growl_8,This pull request,2.5,167
+HSE06_ADMM_ZnO_DZVP_k9,This pull request,2.5,141
+HSE06_ADMM_bands_GaAs_TZVP_k8,This pull request,2.5,66
+HSE06_ADMM_bands_MoS2_layer_TZVP_k12,This pull request,2.5,41
+HSE06_ADMM_forces_MoS2_layer_TZVP_k18,This pull request,2.5,65
+HSE06_Al_metal_aug-TZVP_k12,This pull request,2.5,4276
+HSE06_Fe_UKS_TZVP_k8,This pull request,2.5,2606
+HSE06_Kr_aug-TZVP_k6,This pull request,2.5,2568
+HSE06_MoS2_aug-DZVP_k9_numeric,This pull request,2.5,465
+HSE06_NaCl_aug-DZVP_k8,This pull request,2.5,1470
+HSE06_NaCl_aug-DZVP_k8_2_threads,This pull request,2.5,1443
+HSE06_NaCl_sheared_DZVP_k4,This pull request,2.5,50
+HSE06_Si216_aug-DZVP_Gamma,This pull request,2.5,258
+HSE06_Si8_aug-DZVP_k3,This pull request,2.5,1800
+HSE06_Si_aug-DZVP_k16,This pull request,2.5,591
+HSE06_Si_aug-DZVP_k4_cell_opt,This pull request,2.5,4111
+HSE06_Si_aug-DZVP_k4_numeric,This pull request,2.5,1895
+HSE06_Si_aug-DZVP_k8,This pull request,2.5,2573
+HSE06_Si_sheared_aug-DZVP_k5,This pull request,2.5,1631
+HSE06_bands_Si_aug-DZVP_k6,This pull request,2.5,569
+HSE06_forces_MoS2_layer_aug-DZVP_k6,This pull request,2.5,1627
+HSE06_forces_Si_aug-DZVP_k5_auto,This pull request,2.5,1872
+HSE06_forces_hBN_layer_aug-DZVP_k12,This pull request,2.5,434
+PBE0_ADMM_C_DZVP_k16_by_Growl_1,This pull request,2.5,142
+PBE0_ADMM_CaSO4_DZVP_k5_by_Growl_6,This pull request,2.5,125
+PBE0_ADMM_Li_metal_TZVP_k16_by_Growl_3,This pull request,2.5,113
+PBE0_ADMM_MgO_aug-TZVP_k11,This pull request,2.5,129
+PBE0_ADMM_MgO_aug-TZVP_k12,This pull request,2.5,133
+PBE0_ADMM_MgO_aug-TZVP_k12_GAMMA_CENTERED,This pull request,2.5,140
+PBE0_ADMM_NaCl_TZVP_k8_by_Growl_4,This pull request,2.5,110
+PBE0_ADMM_Si_DZVP_k16_by_Growl_2,This pull request,2.5,58
+PBE0_ADMM_Si_TZVP_k20,This pull request,2.5,131
+PBE0_ADMM_forces_hBN_layer_TZVP_k30,This pull request,2.5,39
+PBE0_Al_metal_aug-DZVP_k12_full_SCF,This pull request,2.5,411
+PBE0_H2O64_TZV2P_Gamma,This pull request,2.5,1949
+PBE0_Si_aug-DZVP_k8_energy,This pull request,2.5,359
+RPA_Al_metal_ccGRB-Q_k8,This pull request,2.5,1271
+RPA_H2O16_cluster_all-electron_def2-TZVP,This pull request,2.5,250
+RPA_H2O64_DZVP_Gamma,This pull request,2.5,307
+RPA_Si_ccGRB-Q_k7,This pull request,2.5,767
+RPA_Si_ccGRB-Q_k8,This pull request,2.5,809
+RPA_Si_ccGRB-Q_k8_GAMMA_CENTERED,This pull request,2.5,814
+RPA_forces_Al_metal_ccGRB-T_k10,This pull request,2.5,1298
+RPA_forces_LiH_all-electron_def2-TZVP_k4,This pull request,2.5,1433
+RPA_forces_Li_UKS_metal_QZ-RPA_k8,This pull request,2.5,4807
+RPA_forces_Mg_metal_QZ-RPA_k4,This pull request,2.5,3565
+RPA_forces_Si_ccGRB-D_k4_numeric,This pull request,2.5,331
+RPA_forces_Si_ccGRB-T_k5,This pull request,2.5,1488
+RPA_forces_Si_ccGRB-T_k6,This pull request,2.5,1502
+RPA_forces_Si_ccGRB-T_k6_GAMMA_CENTERED,This pull request,2.5,1486
+RPA_forces_hBN_ccGRB-Q_k12,This pull request,2.5,766
+RPA_forces_hBN_ccGRB-Q_k12_GAMMA_CENTERED,This pull request,2.5,767
+RPA_forces_hBN_ccGRB-Q_k9,This pull request,2.5,685
+RPA_forces_polyacetylene_ccGRB-Q_k16,This pull request,2.5,179
+RTBSE_benzene_TDA_aug-DZVP,This pull request,2.5,128
+RTBSE_benzene_aug-DZVP,This pull request,2.5,172
+evGW0_Si_aug-DZVP_k9,This pull request,2.5,287
+wB97X-D_ADMM_CO2_DZVP_k6_by_Growl_5,This pull request,2.5,57
+COHSEX_hBN_aug-DZVP_Gamma,before,3,365
+GW_Al_metal_aug-DZVP_k12,before,3,158
+GW_Al_metal_aug-DZVP_k12_GAMMA_CENTERED,before,3,153
+GW_Al_metal_aug-DZVP_k13,before,3,159
+GW_Al_metal_aug-DZVP_k24,before,3,474
+GW_GaAs_aug-DZVP_k6,before,3,470
+GW_MgO_all-electron_def2-TZVP_k4,before,3,1475
+GW_MoS2_3x3_aug-SZV_Gamma,before,3,111
+GW_MoS2_4x4_aug-SZV_Gamma,before,3,183
+GW_MoS2_aug-SZV_k16,before,3,170
+GW_MoS2_aug-SZV_k16_GAMMA_CENTERED,before,3,184
+GW_MoS2_aug-SZV_k9,before,3,78
+GW_NiO_UKS_DZVP_k4,before,3,309
+GW_Si_aug-DZVP_k12,before,3,531
+GW_Si_aug-DZVP_k7,before,3,200
+GW_Si_aug-DZVP_k8_GAMMA_CENTERED,before,3,238
+GW_Si_aug-TZVP_k8,before,3,2551
+GW_WSe2_aug-TZVP_k12,before,3,965
+GW_ZnO_all-electron_def2-TZVP_k4,before,3,1055
+GW_ZrO2_aug-SZV_k2,before,3,2572
+GW_pentacene_all-electron_aug-cc-pVTZ,before,3,865
+GW_polyacetylene_8x_aug-DZVP_Gamma,before,3,99
+HSE06_ADMM_MD_NaCl_DZVP_k4,before,3,243
+HSE06_ADMM_MnO2_UKS_DZVP_k10_by_Growl_10,before,3,98
+HSE06_ADMM_NaLi0.33Mn0.67O2_UKS_TZVP_k4_by_Growl_12,before,3,997
+HSE06_ADMM_NaMnO2_UKS_DZVP_k10_by_Growl_11,before,3,254
+HSE06_ADMM_NiO_UKS_DZVP_k8_by_Growl_9,before,3,316
+HSE06_ADMM_TiO2_TZVP_k8_by_Growl_7,before,3,217
+HSE06_ADMM_ZnO_DZVP_k12_GAMMA_CENTERED,before,3,167
+HSE06_ADMM_ZnO_DZVP_k12_by_Growl_8,before,3,174
+HSE06_ADMM_ZnO_DZVP_k9,before,3,150
+HSE06_ADMM_bands_GaAs_TZVP_k8,before,3,53
+HSE06_ADMM_bands_MoS2_layer_TZVP_k12,before,3,30
+HSE06_ADMM_forces_MoS2_layer_TZVP_k18,before,3,56
+HSE06_Al_metal_aug-TZVP_k12,before,3,3861
+HSE06_Fe_UKS_TZVP_k8,before,3,2468
+HSE06_Kr_aug-TZVP_k6,before,3,2251
+HSE06_MoS2_aug-DZVP_k9_numeric,before,3,384
+HSE06_NaCl_aug-DZVP_k8,before,3,911
+HSE06_NaCl_aug-DZVP_k8_2_threads,before,3,892
+HSE06_NaCl_sheared_DZVP_k4,before,3,42
+HSE06_Si216_aug-DZVP_Gamma,before,3,269
+HSE06_Si8_aug-DZVP_k3,before,3,1626
+HSE06_Si_aug-DZVP_k16,before,3,464
+HSE06_Si_aug-DZVP_k4_cell_opt,before,3,2457
+HSE06_Si_aug-DZVP_k4_numeric,before,3,1359
+HSE06_Si_aug-DZVP_k8,before,3,1721
+HSE06_Si_sheared_aug-DZVP_k5,before,3,841
+HSE06_bands_Si_aug-DZVP_k6,before,3,269
+HSE06_forces_MoS2_layer_aug-DZVP_k6,before,3,1010
+HSE06_forces_Si_aug-DZVP_k5_auto,before,3,403
+HSE06_forces_hBN_layer_aug-DZVP_k12,before,3,219
+PBE0_ADMM_C_DZVP_k16_by_Growl_1,before,3,133
+PBE0_ADMM_CaSO4_DZVP_k5_by_Growl_6,before,3,116
+PBE0_ADMM_Li_metal_TZVP_k16_by_Growl_3,before,3,111
+PBE0_ADMM_MgO_aug-TZVP_k11,before,3,125
+PBE0_ADMM_MgO_aug-TZVP_k12,before,3,160
+PBE0_ADMM_MgO_aug-TZVP_k12_GAMMA_CENTERED,before,3,129
+PBE0_ADMM_NaCl_TZVP_k8_by_Growl_4,before,3,112
+PBE0_ADMM_Si_DZVP_k16_by_Growl_2,before,3,56
+PBE0_ADMM_Si_TZVP_k20,before,3,130
+PBE0_ADMM_forces_hBN_layer_TZVP_k30,before,3,22
+PBE0_Al_metal_aug-DZVP_k12_full_SCF,before,3,295
+PBE0_H2O64_TZV2P_Gamma,before,3,1331
+PBE0_Si_aug-DZVP_k8_energy,before,3,164
+RPA_Al_metal_ccGRB-Q_k8,before,3,1011
+RPA_H2O16_cluster_all-electron_def2-TZVP,before,3,233
+RPA_H2O64_DZVP_Gamma,before,3,487
+RPA_Si_ccGRB-Q_k7,before,3,710
+RPA_Si_ccGRB-Q_k8,before,3,807
+RPA_Si_ccGRB-Q_k8_GAMMA_CENTERED,before,3,765
+RPA_forces_Al_metal_ccGRB-T_k10,before,3,1110
+RPA_forces_LiH_all-electron_def2-TZVP_k4,before,3,1158
+RPA_forces_Li_UKS_metal_QZ-RPA_k8,before,3,4989
+RPA_forces_Mg_metal_QZ-RPA_k4,before,3,3626
+RPA_forces_Si_ccGRB-D_k4_numeric,before,3,254
+RPA_forces_Si_ccGRB-T_k5,before,3,1196
+RPA_forces_Si_ccGRB-T_k6,before,3,1200
+RPA_forces_Si_ccGRB-T_k6_GAMMA_CENTERED,before,3,1226
+RPA_forces_hBN_ccGRB-Q_k12,before,3,799
+RPA_forces_hBN_ccGRB-Q_k12_GAMMA_CENTERED,before,3,790
+RPA_forces_hBN_ccGRB-Q_k9,before,3,710
+RPA_forces_polyacetylene_ccGRB-Q_k16,before,3,172
+RTBSE_benzene_TDA_aug-DZVP,before,3,121
+RTBSE_benzene_aug-DZVP,before,3,165
+evGW0_Si_aug-DZVP_k9,before,3,266
+wB97X-D_ADMM_CO2_DZVP_k6_by_Growl_5,before,3,60
+COHSEX_hBN_aug-DZVP_Gamma,This pull request,3,381
+GW_Al_metal_aug-DZVP_k12,This pull request,3,194
+GW_Al_metal_aug-DZVP_k12_GAMMA_CENTERED,This pull request,3,189
+GW_Al_metal_aug-DZVP_k13,This pull request,3,199
+GW_Al_metal_aug-DZVP_k24,This pull request,3,478
+GW_GaAs_aug-DZVP_k6,This pull request,3,566
+GW_MgO_all-electron_def2-TZVP_k4,This pull request,3,1422
+GW_MoS2_3x3_aug-SZV_Gamma,This pull request,3,123
+GW_MoS2_4x4_aug-SZV_Gamma,This pull request,3,197
+GW_MoS2_aug-SZV_k16,This pull request,3,191
+GW_MoS2_aug-SZV_k16_GAMMA_CENTERED,This pull request,3,199
+GW_MoS2_aug-SZV_k9,This pull request,3,98
+GW_NiO_UKS_DZVP_k4,This pull request,3,335
+GW_Si_aug-DZVP_k12,This pull request,3,536
+GW_Si_aug-DZVP_k7,This pull request,3,243
+GW_Si_aug-DZVP_k8_GAMMA_CENTERED,This pull request,3,276
+GW_Si_aug-TZVP_k8,This pull request,3,2957
+GW_WSe2_aug-TZVP_k12,This pull request,3,1162
+GW_ZnO_all-electron_def2-TZVP_k4,This pull request,3,1370
+GW_ZrO2_aug-SZV_k2,This pull request,3,3112
+GW_pentacene_all-electron_aug-cc-pVTZ,This pull request,3,1214
+GW_polyacetylene_8x_aug-DZVP_Gamma,This pull request,3,147
+HSE06_ADMM_MD_NaCl_DZVP_k4,This pull request,3,310
+HSE06_ADMM_MnO2_UKS_DZVP_k10_by_Growl_10,This pull request,3,109
+HSE06_ADMM_NaLi0.33Mn0.67O2_UKS_TZVP_k4_by_Growl_12,This pull request,3,1099
+HSE06_ADMM_NaMnO2_UKS_DZVP_k10_by_Growl_11,This pull request,3,268
+HSE06_ADMM_NiO_UKS_DZVP_k8_by_Growl_9,This pull request,3,293
+HSE06_ADMM_TiO2_TZVP_k8_by_Growl_7,This pull request,3,230
+HSE06_ADMM_ZnO_DZVP_k12_GAMMA_CENTERED,This pull request,3,202
+HSE06_ADMM_ZnO_DZVP_k12_by_Growl_8,This pull request,3,191
+HSE06_ADMM_ZnO_DZVP_k9,This pull request,3,167
+HSE06_ADMM_bands_GaAs_TZVP_k8,This pull request,3,75
+HSE06_ADMM_bands_MoS2_layer_TZVP_k12,This pull request,3,46
+HSE06_ADMM_forces_MoS2_layer_TZVP_k18,This pull request,3,70
+HSE06_Al_metal_aug-TZVP_k12,This pull request,3,4951
+HSE06_Fe_UKS_TZVP_k8,This pull request,3,3119
+HSE06_Kr_aug-TZVP_k6,This pull request,3,3012
+HSE06_MoS2_aug-DZVP_k9_numeric,This pull request,3,492
+HSE06_NaCl_aug-DZVP_k8,This pull request,3,1954
+HSE06_NaCl_aug-DZVP_k8_2_threads,This pull request,3,2007
+HSE06_NaCl_sheared_DZVP_k4,This pull request,3,64
+HSE06_Si216_aug-DZVP_Gamma,This pull request,3,328
+HSE06_Si8_aug-DZVP_k3,This pull request,3,2166
+HSE06_Si_aug-DZVP_k16,This pull request,3,716
+HSE06_Si_aug-DZVP_k4_cell_opt,This pull request,3,5074
+HSE06_Si_aug-DZVP_k4_numeric,This pull request,3,2022
+HSE06_Si_aug-DZVP_k8,This pull request,3,2859
+HSE06_Si_sheared_aug-DZVP_k5,This pull request,3,1836
+HSE06_bands_Si_aug-DZVP_k6,This pull request,3,607
+HSE06_forces_MoS2_layer_aug-DZVP_k6,This pull request,3,1810
+HSE06_forces_Si_aug-DZVP_k5_auto,This pull request,3,1986
+HSE06_forces_hBN_layer_aug-DZVP_k12,This pull request,3,602
+PBE0_ADMM_C_DZVP_k16_by_Growl_1,This pull request,3,168
+PBE0_ADMM_CaSO4_DZVP_k5_by_Growl_6,This pull request,3,141
+PBE0_ADMM_Li_metal_TZVP_k16_by_Growl_3,This pull request,3,119
+PBE0_ADMM_MgO_aug-TZVP_k11,This pull request,3,152
+PBE0_ADMM_MgO_aug-TZVP_k12,This pull request,3,151
+PBE0_ADMM_MgO_aug-TZVP_k12_GAMMA_CENTERED,This pull request,3,148
+PBE0_ADMM_NaCl_TZVP_k8_by_Growl_4,This pull request,3,120
+PBE0_ADMM_Si_DZVP_k16_by_Growl_2,This pull request,3,62
+PBE0_ADMM_Si_TZVP_k20,This pull request,3,150
+PBE0_ADMM_forces_hBN_layer_TZVP_k30,This pull request,3,38
+PBE0_Al_metal_aug-DZVP_k12_full_SCF,This pull request,3,470
+PBE0_H2O64_TZV2P_Gamma,This pull request,3,2147
+PBE0_Si_aug-DZVP_k8_energy,This pull request,3,415
+RPA_Al_metal_ccGRB-Q_k8,This pull request,3,1291
+RPA_H2O16_cluster_all-electron_def2-TZVP,This pull request,3,249
+RPA_H2O64_DZVP_Gamma,This pull request,3,338
+RPA_Si_ccGRB-Q_k7,This pull request,3,887
+RPA_Si_ccGRB-Q_k8,This pull request,3,842
+RPA_Si_ccGRB-Q_k8_GAMMA_CENTERED,This pull request,3,846
+RPA_forces_Al_metal_ccGRB-T_k10,This pull request,3,1405
+RPA_forces_LiH_all-electron_def2-TZVP_k4,This pull request,3,1562
+RPA_forces_Li_UKS_metal_QZ-RPA_k8,This pull request,3,5264
+RPA_forces_Mg_metal_QZ-RPA_k4,This pull request,3,3949
+RPA_forces_Si_ccGRB-D_k4_numeric,This pull request,3,360
+RPA_forces_Si_ccGRB-T_k5,This pull request,3,1534
+RPA_forces_Si_ccGRB-T_k6,This pull request,3,1578
+RPA_forces_Si_ccGRB-T_k6_GAMMA_CENTERED,This pull request,3,1574
+RPA_forces_hBN_ccGRB-Q_k12,This pull request,3,890
+RPA_forces_hBN_ccGRB-Q_k12_GAMMA_CENTERED,This pull request,3,884
+RPA_forces_hBN_ccGRB-Q_k9,This pull request,3,790
+RPA_forces_polyacetylene_ccGRB-Q_k16,This pull request,3,190
+RTBSE_benzene_TDA_aug-DZVP,This pull request,3,133
+RTBSE_benzene_aug-DZVP,This pull request,3,181
+evGW0_Si_aug-DZVP_k9,This pull request,3,313
+wB97X-D_ADMM_CO2_DZVP_k6_by_Growl_5,This pull request,3,66
