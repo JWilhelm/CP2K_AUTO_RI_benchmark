@@ -1,4 +1,4 @@
-set,system,quantity,unit,RI_AO_RATIO,error before,error this pull request,reference value,reference value before this pull request (RI_AO_RATIO 8)
+set,calculation,quantity,unit,RI_AO_RATIO,error before,error this pull request,reference value,reference value before this pull request (RI_AO_RATIO 8)
 "GW100, 30 grid points per orbital",01_He,G0W0@PBE HOMO,meV,1.5,-2.0000,1.0000,-22215.0000,-22217.0000
 "GW100, 7 grid points per orbital",01_He,G0W0@PBE HOMO,meV,1.5,-2.0000,1.0000,-22215.0000,-22217.0000
 "GW100, 30 grid points per orbital",01_He,G0W0@PBE HOMO,meV,2,-2.0000,1.0000,-22215.0000,-22217.0000
@@ -4004,6 +4004,11 @@ crystals,COHSEX_hBN_aug-DZVP_Gamma,band gap,meV,2,48.0000,7.0000,8751.0000,
 crystals,COHSEX_hBN_aug-DZVP_Gamma,band gap,meV,2.5,55.0000,-4.0000,8751.0000,
 crystals,COHSEX_hBN_aug-DZVP_Gamma,band gap,meV,3,41.0000,0.0000,8751.0000,
 crystals,COHSEX_hBN_aug-DZVP_Gamma,band gap,meV,4,36.0000,4.0000,8751.0000,
+crystals,GW_AlN_aug-DZVP_k4,band gap,meV,1.5,-17.0000,-8.0000,5801.0000,
+crystals,GW_AlN_aug-DZVP_k4,band gap,meV,2,-8.0000,-4.0000,5801.0000,
+crystals,GW_AlN_aug-DZVP_k4,band gap,meV,2.5,-1.0000,0.0000,5801.0000,
+crystals,GW_AlN_aug-DZVP_k4,band gap,meV,3,0.0000,0.0000,5801.0000,
+crystals,GW_AlN_aug-DZVP_k4,band gap,meV,4,-2.0000,0.0000,5801.0000,
 crystals,GW_GaAs_aug-DZVP_k6,band gap,meV,1.5,-9.0000,-6.0000,613.0000,
 crystals,GW_GaAs_aug-DZVP_k6,band gap,meV,2,-4.0000,0.0000,613.0000,
 crystals,GW_GaAs_aug-DZVP_k6,band gap,meV,2.5,-2.0000,-1.0000,613.0000,

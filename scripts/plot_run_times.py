@@ -3,7 +3,7 @@
 import csv,sys,statistics as st
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 plt.rcParams.update({'font.family':['Liberation Sans','DejaVu Sans'],'font.size':9})
-T={(r['system'],r['version'],r['RI_AO_RATIO']):float(r['wall time (s)']) for r in csv.DictReader(open(sys.argv[1]))}
+T={(r['calculation'],r['version'],r['RI_AO_RATIO']):float(r['wall time (s)']) for r in csv.DictReader(open(sys.argv[1]))}
 S=sorted({k[0] for k in T}); N='This pull request'; M='before'
 G=[('Hartree-Fock',('HSE06','PBE0','wB97','TDDFT'),'#0060b0','o'),('RPA',('RPA',),'#e07b00','s'),('$GW$, BSE',('GW','ev','COH','RTBSE'),'#1a8a3a','^')]
 fig,ax=plt.subplots(1,2,figsize=(7.2,4.2),sharex=True,sharey=True)

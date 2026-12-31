@@ -12,13 +12,13 @@ Hartree-Fock exchange, RPA and GW calculations with the RI basis set that CP2K g
 
 ![errors of crystals](errors_crystals.png)
 
-Each point is the median of the absolute errors of all systems of the panel; for the crystals (and a few other periodic systems and clusters) also the mean, because the errors of
+Each point is the median of the absolute errors of all calculations of the panel; in the second figure (crystals, layers, liquid water, a polymer, a cluster and a molecule) also the mean, because the errors of
 transition metal oxides are much larger than those of silicon.
 
 **COHSEX, hBN.** Static COHSEX moves a very high level below the valence band, before and with this pull request, so that the band gap printed by CP2K is negative. The figure and
 `results.csv` contain the gap between the levels of the PBE band edges.
 
-| systems | quantity | RI-RS grid points per orbital | reference |
+| calculations | quantity | RI-RS grid points per orbital | reference |
 |---|---|---|---|
 | 100 molecules of GW100, GTH pseudopotentials | G₀W₀@PBE HOMO and LUMO, Hartree-Fock energy with PBE orbitals, RPA correlation energy | 30 (`EPS_FILTER 1.0E-12`) and 7 (default of `GRID_OPTIMIZATION`, default `EPS_FILTER`) | this pull request, `RI_AO_RATIO 8`, 30 grid points |
 | 15 molecules with all electrons, cc-pVDZ | Hartree-Fock energy | 30 | Hartree-Fock with four-center integrals, without RI |
@@ -29,11 +29,11 @@ transition metal oxides are much larger than those of silicon.
 RI functions become nearly linearly dependent, or the number of RI-RS grid points of the benchmark set is too small for them. The reference has
 `RI_AO_RATIO 8` for `HSE06_Al_metal_aug-TZVP_k12`, `RPA_Al_metal_ccGRB-Q_k8`, `RPA_forces_Li_UKS_metal_QZ-RPA_k8`, `HSE06_Si216_aug-DZVP_Gamma` and `HSE06_MgO_aug-DZVP_k8` (Li and
 Si216: not enough memory for 10), and `RI_AO_RATIO 6` for `HSE06_Kr_aug-TZVP_k6`, `COHSEX_hBN_aug-DZVP_Gamma`, `RPA_H2O64_DZVP_Gamma`, `HSE06_Fe_UKS_TZVP_k8`,
-`GW_WSe2_aug-TZVP_k12` and the two MoS₂ supercells at the Γ-point. The folder names `reference_ratio_...` contain the value for every system.
+`GW_WSe2_aug-TZVP_k12` and the two MoS₂ supercells at the Γ-point. The folder names `reference_ratio_...` contain the value for every calculation.
 
-**Same settings before and with this pull request.** For every system, the inputs before and with this pull request are the same except for `RI_AO_RATIO` and defaults that this
+**Same settings before and with this pull request.** For every calculation, the inputs before and with this pull request are the same except for `RI_AO_RATIO` and defaults that this
 pull request changes. Two of them are written explicitly in the inputs: `RI_CUTOFF_ATTENUATION 0.2` for molecules (before: truncated Coulomb metric) and `TIKHONOV 1.0E-6` for GW with
-k-points (before: 1.0E-4). The third, `REGULARIZATION_RI` for GW and RPA of molecules with `AUTO_RI`, is now 1.0E-6 (before: 0) and not written in the inputs. No other parameter was adjusted for single systems; for iron, `MAX_SCF` is 1000 instead of 400 with `RI_AO_RATIO` 1.5, 4 and 6 (before and with
+k-points (before: 1.0E-4). The third, `REGULARIZATION_RI` for GW and RPA of molecules with `AUTO_RI`, is now 1.0E-6 (before: 0) and not written in the inputs. No other parameter was adjusted for single materials; for iron, `MAX_SCF` is 1000 instead of 400 with `RI_AO_RATIO` 1.5, 4 and 6 (before and with
 this pull request). The k-point meshes, plane-wave cutoffs and basis sets are those of the benchmark set; their convergence is not tested here, because the reference uses the same ones.
 
 **How the defaults were chosen.** ω = 0.2 bohr⁻¹ keeps the RI metric short-ranged (1/r is reduced to below 1 % beyond 5 Å). `TIKHONOV`: the band gaps of 17 crystals agree within 1-2 meV for 10⁻⁶ and
@@ -56,7 +56,7 @@ and 3 and at most 400 steps: before, 5 of 9 calculations converged, with this pu
 calculations converged. Because the RI functions are fitted a second time after the fourth SCF step, the converged energy with this pull request depends on the mixing: by up to
 1.5 meV per atom with `RI_AO_RATIO 3` and 3 meV with 2 (before: below 0.01 meV).
 
-The panels contain only the systems for which the calculations with all five values and the reference are finished. Every system of the error benchmark is listed in `results.csv`; systems of the benchmark set for
+The panels contain only the materials for which the calculations with all five values and the reference are finished. Every material and molecule of the error benchmark is listed in `results.csv`; calculations of the benchmark set for
 which only the run time was measured (forces, bands, further k-point meshes, molecular dynamics, real-time BSE) are only in `run_times.csv`.
 A calculation that ran out of memory or did not converge is marked `not finished`. 
 
@@ -73,7 +73,7 @@ A calculation that ran out of memory or did not converge is marked `not finished
 RI basis. The gap scatters by up to 0.2 eV between neighboring values of `RI_AO_RATIO`, also in the reference. With 20 instead of 7 grid points per orbital
 (`crystals_GW_MgO_more_grid_points`), it is 6.148 and 6.114 eV with `RI_AO_RATIO` 2 and 3 before, and 6.113 and 6.116 eV with this pull request.
 
-**Systems that become clearly worse with this pull request** (absolute errors before → with this pull request; all others in `results.csv`):
+**Materials and molecules that become clearly worse with this pull request** (absolute errors before → with this pull request; all others in `results.csv`):
 
 - `RI_AO_RATIO 3`, crystals: band gap of all-electron MgO 83 → 218 meV, ZrO₂ 0 → 4 meV; RPA correlation energy of polyacetylene 4.3 → 8.7 and hBN 253 → 299 meV per atom;
   HSE06 energy of iron 0.7 → 2.3 meV per atom. The median error of the 19 band gaps increases from 2 to 3 meV, the mean decreases from 24 to 14 meV, mostly because of MoS₂ supercells.
@@ -117,5 +117,5 @@ calculation takes 602 s with this pull request (`run_times_forces_Si_analytic`; 
 ## Files
 
 - `results.csv`: errors of all test cases, in meV or meV per atom; also exact exchange with RPA and the orbital energies of the all-electron molecules
-- `*.tar.gz`: inputs and outputs, one folder per system and `RI_AO_RATIO`. Lines with user, host and folder names are removed from the outputs.
-- `scripts`: plots of the figures
+- `*.tar.gz`: inputs and outputs, one folder per calculation and `RI_AO_RATIO`. Lines with user, host and folder names are removed from the outputs.
+- `scripts`: plots of the figures (`plot_errors.py`: molecules)
