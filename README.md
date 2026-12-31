@@ -33,7 +33,7 @@ Si216: not enough memory for 10), and `RI_AO_RATIO 6` for `HSE06_Kr_aug-TZVP_k6`
 
 **Same settings before and with this pull request.** For every system, the inputs before and with this pull request are the same except for `RI_AO_RATIO` and defaults that this
 pull request changes. Two of them are written explicitly in the inputs: `RI_CUTOFF_ATTENUATION 0.2` for molecules (before: truncated Coulomb metric) and `TIKHONOV 1.0E-6` for GW with
-k-points (before: 1.0E-4). The third, `REGULARIZATION_RI` for GW and RPA of molecules with `AUTO_RI`, is now 1.0E-6 and not written in the inputs. No other parameter was adjusted for single systems; for iron, `MAX_SCF` is 1000 instead of 400 with `RI_AO_RATIO` 1.5, 4 and 6 (before and with
+k-points (before: 1.0E-4). The third, `REGULARIZATION_RI` for GW and RPA of molecules with `AUTO_RI`, is now 1.0E-6 (before: 0) and not written in the inputs. No other parameter was adjusted for single systems; for iron, `MAX_SCF` is 1000 instead of 400 with `RI_AO_RATIO` 1.5, 4 and 6 (before and with
 this pull request). The k-point meshes, plane-wave cutoffs and basis sets are those of the benchmark set; their convergence is not tested here, because the reference uses the same ones.
 
 **How the defaults were chosen.** ω = 0.2 bohr⁻¹ keeps the RI metric short-ranged (1/r is reduced to below 1 % beyond 5 Å). `TIKHONOV`: the band gaps of 17 crystals agree within 1-2 meV for 10⁻⁶ and
@@ -109,6 +109,7 @@ calculation takes 602 s with this pull request (`run_times_forces_Si_analytic`; 
 - `AUTO_RI` generates its starting functions itself; the size given with `AUTO_BASIS RI_AUX` has no influence. A given `BASIS_SET RI_AUX` is still used as the starting set.
 - `RESTART_FILE_NAME` (RPA and Hartree-Fock with k-points): files of older versions are rejected; the basis sets, `RI_AO_RATIO` and `RI_CUTOFF_ATTENUATION` have to be those of the file.
   `Z_lP.matrix` (GW of molecules and at the Γ-point): files of older versions or with another RI metric are rejected.
+- Removed keywords: `OCC_EMPTY_FRONTIER_ORBITAL_WINDOW`, `REBUILD_INTERVAL` and `REBUILD_EPS_SCF_FACTOR` of `AUTO_RI`; `CUTOFF_RADIUS_RI` of `RI_RS` (Hartree-Fock) and `RI_RS_RPA`.
 - `CUTOFF_RADIUS_RI` still exists in the `GW` section for GW without RI-RS.
 - `GRID_OPTIMIZATION` leaves out combinations of RI functions that contribute less than 10⁻¹⁰ of the sum of the squared three-center integrals, also without `AUTO_RI`.
 - Regtests: the finite-difference tests of the H₂ slab check the three force components of one atom instead of both.
