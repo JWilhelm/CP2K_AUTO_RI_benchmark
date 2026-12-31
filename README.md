@@ -12,8 +12,8 @@ Hartree-Fock exchange, RPA and GW calculations with the RI basis set that CP2K g
 
 ![errors of crystals](errors_crystals.png)
 
-Each point is the median of the absolute errors of all calculations of the panel; in the second figure (crystals, layers, liquid water, a polymer, a cluster and a molecule) also the mean, because the errors of
-transition metal oxides are much larger than those of silicon.
+First figure: median of the absolute errors of all molecules. Second figure: mean of the absolute errors of all calculations of the panel. Largest absolute error of the second figure with `RI_AO_RATIO 3`, before and
+with this pull request: total energy 97 and 25 meV per atom (NiO), RPA correlation energy 17 and 9 meV per atom (without the hBN layer, see below), band gap 240 (3×3 MoS₂ layer) and 218 meV (all-electron MgO; all others at most 5 meV).
 
 **COHSEX, hBN.** Static COHSEX moves a very high level below the valence band, before and with this pull request, so that the band gap printed by CP2K is negative. The figure and
 `results.csv` contain the gap between the levels of the PBE band edges.
