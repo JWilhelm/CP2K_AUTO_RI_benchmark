@@ -16,10 +16,10 @@ P=[('total energy','(a) Hartree-Fock: total energy','32 calculations:\ncrystals,
    ('RPA correlation energy','(b) RPA: correlation energy','12 calculations: crystals,\nliquid water, cluster, polymer','meV/atom',12),
    ('band gap','(c) $GW$ or COHSEX: band gap','19 calculations:\ncrystals, layers, 1 molecule','meV',19)]
 C={'before':('Before','0.45'),'This pull request':('This pull request','#e07b00')}
-a_min=[.5,.5,5]
+a_min=[.5,.5,.5]
 BOX=dict(frameon=True,fancybox=False,edgecolor='black',facecolor='white',framealpha=1)
 def axis(a,k):
-    a.set_yscale('log'); a.set_ylim(a_min[k],1000); a.set_yticks([1,10,100,1000] if k<2 else [10,100,1000]); a.yaxis.set_major_formatter(FuncFormatter(lambda y,_:'%g'%y))
+    a.set_yscale('log'); a.set_ylim(a_min[k],1000); a.set_yticks([1,10,100,1000]); a.yaxis.set_major_formatter(FuncFormatter(lambda y,_:'%g'%y))
     a.grid(True,color='0.85',lw=.5); a.grid(True,which='minor',color='0.93',lw=.4); a.set_axisbelow(True)
 fig,ax=plt.subplots(1,3,figsize=(7.8,4.4))
 for k,(q,name,what,unit,n) in enumerate(P):
@@ -31,5 +31,5 @@ for k,(q,name,what,unit,n) in enumerate(P):
     axis(a,k); a.xaxis.set_major_locator(MultipleLocator(1)); a.xaxis.set_minor_locator(MultipleLocator(.5)); a.set_xlim(1.3,4.2)
     a.set_title(name+'\n'+what+('\n' if '\n' not in what else ''),loc='left',fontsize=9); a.set_ylabel('|Error| (%s)'%unit); a.set_xlabel('RI functions per orbital\n(RI_AO_RATIO)')
 h,l=ax[0].get_legend_handles_labels(); fig.legend(h,l,loc='lower center',bbox_to_anchor=(.5,.13),ncol=2,**BOX)
-fig.text(.5,.012,'Reference: This pull request with the largest RI_AO_RATIO (10, 8 or 6) that finished.\nBefore: CP2K master with the pull requests 7514, 7484 and 7321.',ha='center',va='bottom',fontsize=8)
+fig.text(.5,.012,'Reference: This pull request with the largest RI_AO_RATIO (10, 8 or 6) that finished.\nBefore: CP2K master with the pull requests 7514, 7484 and 7321. $GW$ of MgO and ZnO with all electrons: see README.md.',ha='center',va='bottom',fontsize=8)
 fig.tight_layout(rect=(0,.225,1,1)); fig.savefig(sys.argv[2],dpi=170)
